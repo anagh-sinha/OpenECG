@@ -6,3 +6,6 @@ numpy
 scipy
 pillow
 neurokit2
+h5py
+scikit-learn
+tqdm
