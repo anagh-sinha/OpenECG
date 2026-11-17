@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>OpenECG</title>
+<style>body{font-family:system-ui;max-width:640px;margin:0 auto;padding:16px}
+button,label.b{display:block;width:100%;padding:16px;font-size:18px;border-radius:12px;border:0;background:#c62828;color:#fff;text-align:center;margin:12px 0}
+pre{white-space:pre-wrap;background:#f5f5f5;padding:12px;border-radius:8px}img{max-width:100%}</style></head><body>
+<h1>OpenECG</h1><p>Take or upload a photo of an ECG.</p>
+<label class="b">Take / choose photo<input id="f" type="file" accept="image/*" capture="environment" hidden></label>
+<img id="p"><pre id="o"></pre>
+<script>
+f.onchange=async()=>{const file=f.files[0];if(!file)return;p.src=URL.createObjectURL(file);o.textContent="Analyzing…";
+const fd=new FormData();fd.append("image",file);
+try{const r=await fetch("/analyze",{method:"POST",body:fd});const j=await r.json();
+o.textContent=j.report+"\n\n— Measurements —\n"+JSON.stringify(j.measurements,null,1)+"\nDigitizer quality: "+j.digitizer_quality+" "+(j.digitizer_notes||[]).join("; ")}
+catch(e){o.textContent="Error: "+e}};
+</script></body></html>

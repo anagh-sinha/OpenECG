@@ -1,0 +1,5 @@
+tests
+weights
+*.log
+__pycache__
+.git
