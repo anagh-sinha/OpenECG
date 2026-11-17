@@ -1,11 +1,11 @@
-fastapi
-uvicorn[standard]
-python-multipart
 opencv-python-headless
 numpy
 scipy
 pillow
 neurokit2
+huggingface_hub
+torch
 h5py
 scikit-learn
+matplotlib
 tqdm

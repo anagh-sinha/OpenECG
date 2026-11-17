@@ -7,7 +7,18 @@ from .types import Digitized
 ROOT = os.path.join(os.path.dirname(__file__), "..")
 FOUNDER = os.path.join(ROOT, "third_party", "ECGFounder")
 CKPT = os.environ.get("ECGFOUNDER_CKPT", os.path.join(ROOT, "weights", "ECGFounder", "12_lead_ECGFounder.pth"))
+WEIGHTS_REPO = os.environ.get("OPENECG_WEIGHTS_REPO", "anaghsinha/openecg-weights")
 _model = _labels = None
+
+
+def _ckpt_path():
+    if os.path.exists(CKPT):
+        return CKPT
+    try:
+        from huggingface_hub import hf_hub_download
+        return hf_hub_download(WEIGHTS_REPO, "12_lead_ECGFounder.pth")
+    except Exception:
+        return None
 
 
 def _load():
@@ -21,7 +32,7 @@ def _load():
     m = Net1D(in_channels=12, base_filters=64, ratio=1, filter_list=[64, 160, 160, 400, 400, 1024, 1024],
               m_blocks_list=[2, 2, 2, 3, 3, 4, 4], kernel_size=16, stride=2, groups_width=16,
               verbose=False, use_bn=False, use_do=False, n_classes=len(_labels))
-    sd = torch.load(CKPT, map_location="cpu", weights_only=False)["state_dict"]
+    sd = torch.load(_ckpt_path(), map_location="cpu", weights_only=False)["state_dict"]
     m.load_state_dict(sd)                       # strict: keeps the pretrained 150-label head
     dev = "cuda" if torch.cuda.is_available() else "cpu"
     _model = m.to(dev).eval()
@@ -44,16 +55,22 @@ def build_input(d: Digitized) -> np.ndarray:
     return x
 
 
-def classify(d: Digitized, top_k: int = 5):
-    if not os.path.exists(CKPT) or not os.path.isdir(FOUNDER):
-        return []
+def predict(x, top_k: int = 5):
+    """x: raw (12, 5000) array at 500 Hz in mV, standard lead order. Returns [(label, prob)]."""
     import torch
     _load()
     sys.path.insert(0, FOUNDER)
     from util import filter_bandpass
-    x = filter_bandpass(build_input(d), 500)
+    x = filter_bandpass(np.asarray(x, np.float32), 500)
     x = (x - x.mean()) / (x.std() + 1e-8)
     with torch.no_grad():
-        p = torch.sigmoid(_model(torch.tensor(x[None], dtype=torch.float32).to(next(_model.parameters()).device)))[0].cpu().numpy()
+        dev = next(_model.parameters()).device
+        p = torch.sigmoid(_model(torch.tensor(x[None], dtype=torch.float32).to(dev)))[0].cpu().numpy()
     idx = np.argsort(-p)[:top_k]
     return [(_labels[i], float(p[i])) for i in idx]
+
+
+def classify(d: Digitized, top_k: int = 5):
+    if not os.path.isdir(FOUNDER) or _ckpt_path() is None:
+        return []
+    return predict(build_input(d), top_k)
