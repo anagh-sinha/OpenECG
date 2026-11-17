@@ -9,3 +9,10 @@ h5py
 scikit-learn
 matplotlib
 tqdm
+pydantic
+litellm
+babel
+pyyaml
+pycountry
+sentencepiece
+transformers

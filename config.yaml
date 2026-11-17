@@ -1,0 +1,34 @@
+# Settings only: thresholds, keyword lists, model names. No clinical prose lives in code.
+thresholds:
+  finding_min: 0.5          # classifier probability needed to report a finding
+  verdict_min: 0.6          # probability needed for an abnormal / urgent / normal verdict
+  normal_max_abnormal: 0.4  # "likely normal" also needs P(abnormal) below this
+  hr_high: 100
+  hr_low: 60
+  qrs_wide_ms: 120
+  qtc_long_ms: 470
+  irregular_rr_cv: 0.15
+generic_labels: [ABNORMAL ECG, NORMAL ECG, NORMAL SINUS RHYTHM, SINUS RHYTHM, otherwise normal ecg, BORDERLINE ECG, UNDETERMINED RHYTHM]
+urgent_keywords: [STEMI, ACUTE MI, INJURY PATTERN, VENTRICULAR TACHYCARDIA, WIDE QRS TACHYCARDIA, COMPLETE HEART BLOCK]
+cardiomyopathy_keywords: [HYPERTROPHY, BUNDLE BRANCH BLOCK, LOW VOLTAGE, INFARCT, ATRIAL ENLARGEMENT, ATRIAL FIBRILLATION, PREMATURE VENTRICULAR, PROLONGED QT, CONDUCTION DELAY, REPOLARIZATION, QRS WIDENING, FASCICULAR]
+languages: [en, hi, bn, ta, te, mr, gu, kn, ml, pa, ur, es, fr, ar, zh]
+nllb_overrides: {ar: arb_Arab, zh: zho_Hans}
+llm:
+  models: [gemini/gemini-2.5-flash, huggingface/Qwen/Qwen2.5-72B-Instruct]   # tried in order; keys: GEMINI_API_KEY, HF_TOKEN
+  keys: {gemini: GEMINI_API_KEY, huggingface: HF_TOKEN}
+  temperature: 0.2
+  timeout: 60
+grounding:
+  icd10: I42.9              # cardiomyopathy (NIH MedlinePlus Connect)
+# English source for the no-LLM fallback card; machine-translated at run time
+fallback_texts:
+  verdict:
+    urgent: "Possible emergency"
+    abnormal: "Abnormal: please have a doctor review this ECG"
+    likely_normal: "Likely normal"
+    uncertain: "Uncertain result"
+    unavailable: "The AI classifier was not available; only measurements were checked"
+  findings_header: "Findings from the AI model (shown in English medical terms; ask your doctor to explain them):"
+  measurements_header: "Approximate measurements from the photo:"
+  disclaimer: "This is an automated aid, not a medical diagnosis or a replacement for a doctor. Reading an ECG from a photo is experimental and can be wrong."
+  emergency: "Seek emergency care right away for severe chest pain, fainting, sudden severe breathlessness, or a very fast or irregular heartbeat with dizziness."
