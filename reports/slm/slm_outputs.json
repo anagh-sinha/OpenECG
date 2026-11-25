@@ -1,0 +1,144 @@
+{
+ "high_risk/English": {
+  "facts": {
+   "facts": [
+    "Chance of weak heart pumping (LVEF <= 45%), sign of cardiomyopathy: high (85%)",
+    "Chance of thick heart wall (>= 13 mm), sign of hypertrophic cardiomyopathy: high (65%)",
+    "Chance of leaky mitral valve: high (88%)",
+    "Chance of narrowed aortic valve: high (78%)",
+    "Heart rate: 88 beats per minute"
+   ],
+   "urgency": "see_doctor_soon",
+   "weak_pumping_percent": 85
+  },
+  "text": "### What the ECG Shows\nThe ECG shows some changes that might indicate problems with your heart. It suggests that your heart muscle might be thicker than normal and that your heart valves may not be working perfectly.\n\n### What it Might Mean\n- There is a high chance (85%) that your heart is not pumping blood as well as it should.\n- There is also a high chance (65%) that your heart walls are thicker than they should be.\n- Your mitral valve, which helps control blood flow between two chambers of your heart, might be leaking (88% chance).\n- Your aortic valve, which controls blood flow from your heart to the rest of your body, might be narrowed (78% chance).\n\n### What to Do Next\nIt's important to talk to your doctor about these results. They will likely want to do more tests to understand what’s happening with your heart better. You might need to see a specialist who focuses on heart problems.\n\n### Important\nRemember, this is just an estimate from a screening test. It does not mean you have a heart problem for sure. Your doctor will help you understand more and decide what steps to take next.",
+  "problems": [],
+  "attempts": 1
+ },
+ "high_risk/Hindi": {
+  "facts": {
+   "facts": [
+    "Chance of weak heart pumping (LVEF <= 45%), sign of cardiomyopathy: high (85%)",
+    "Chance of thick heart wall (>= 13 mm), sign of hypertrophic cardiomyopathy: high (65%)",
+    "Chance of leaky mitral valve: high (88%)",
+    "Chance of narrowed aortic valve: high (78%)",
+    "Heart rate: 88 beats per minute"
+   ],
+   "urgency": "see_doctor_soon",
+   "weak_pumping_percent": 85
+  },
+  "text": "## तालस्वरूप की परिकल्पना क्या दिखाती है\n\nतालस्वरूप की परिकल्पना से यह मालूम होता है कि आपका ताल बहुत कम गति से कार्य कर रहा है। यह एक बड़ी भावना दिखाता है कि आपका ताल बहुत नीचे कार्य कर रहा है जो तालमेथापी का चिह्न हो सकता है। इसकी संभावना बहुत अधिक है, 85%।\n\n## यह क्या अर्थित किया जा सकता है\n\nयह तालस्वरूप की परिकल्पना आपके ताल की गति और उसके कार्य के बारे में बहुत खतरनाक चिह्न दिखाती है। आपके ताल की दर 88 बार प्रति मिनट है, जो नियमित है। लेकिन आपक",
+  "problems": [],
+  "attempts": 1
+ },
+ "high_risk/Spanish": {
+  "facts": {
+   "facts": [
+    "Chance of weak heart pumping (LVEF <= 45%), sign of cardiomyopathy: high (85%)",
+    "Chance of thick heart wall (>= 13 mm), sign of hypertrophic cardiomyopathy: high (65%)",
+    "Chance of leaky mitral valve: high (88%)",
+    "Chance of narrowed aortic valve: high (78%)",
+    "Heart rate: 88 beats per minute"
+   ],
+   "urgency": "see_doctor_soon",
+   "weak_pumping_percent": 85
+  },
+  "text": "### ¿Qué muestra el ECG?\n\nEl ECG muestra que hay un alto riesgo de que su corazón no esté bombeando sangre lo suficientemente fuerte. Esto se llama hipocinesia miocárdica y significa que el porcentaje de sangre que su corazón puede bombear es bajo (85%).\n\nTambién muestra que hay un alto riesgo de que las paredes de su corazón estén muy gruesas (65%). Esto se llama miocardiopatía hipertrofica.\n\nAdemás, hay un alto riesgo de que su válvula mitral no cierre correctamente (88%). Esto se llama regurgitación mitral.\n\nY finalmente, hay un alto riesgo de que su válvula aórtica esté estrechada (78%). Esto se llama estenosis aórtica.\n\n### ¿Qué podría significar esto?\n\nEstos resultados sugieren que hay algunas áreas de preocupación en su corazón. El corazón no está bombeando sangre lo suficientemente bien, tiene paredes muy gruesas, la válvula mitral no cierra correctamente y la válvula aórtica está estrechada. Estos problemas pueden ser graves y necesitan atención médica.\n\n### ¿Qué hacer a continuación?\n\nEs importante que visite a un médico para discutir estos resultados. El médico le ayudará a entender mejor lo que significa cada uno de estos hallazgos y decidirá qué pruebas adicionales se necesitan. También discutirá con usted cómo manejar estas condiciones y cuándo debe volver a revisarse.\n\n### Importante\n\nEstos son solo resultados de una prueba de screening. No significa que tenga ninguna enfermedad. Es importante seguir las indicaciones del médico para asegurarse de que todo esté bien con su corazón.",
+  "problems": [],
+  "attempts": 1
+ },
+ "low_risk/English": {
+  "facts": {
+   "facts": [
+    "Chance of weak heart pumping (LVEF <= 45%), sign of cardiomyopathy: low (0%)",
+    "Chance of thick heart wall (>= 13 mm), sign of hypertrophic cardiomyopathy: low (10%)",
+    "Heart rate: 68 beats per minute"
+   ],
+   "urgency": "routine",
+   "weak_pumping_percent": 0
+  },
+  "text": "### What the ECG Shows\nThe ECG shows your heart rate is 68 beats per minute, which is within the normal range.\n\n### What it Might Mean\n- There is a very low chance (0%) that your heart is not pumping well enough.\n- There is a low chance (10%) that your heart muscle is thicker than usual.\n\n### What to Do Next\n- No specific actions are needed based on these results.\n- It's a good idea to talk to your doctor about any concerns you have.\n\n### Important\nRemember, this is just an estimate from a screening test. It does not give a full picture of your heart health. Your doctor will help you understand more about your heart and what to do next.",
+  "problems": [],
+  "attempts": 1
+ },
+ "low_risk/Hindi": {
+  "facts": {
+   "facts": [
+    "Chance of weak heart pumping (LVEF <= 45%), sign of cardiomyopathy: low (0%)",
+    "Chance of thick heart wall (>= 13 mm), sign of hypertrophic cardiomyopathy: low (10%)",
+    "Heart rate: 68 beats per minute"
+   ],
+   "urgency": "routine",
+   "weak_pumping_percent": 0
+  },
+  "text": "# त्रिपीठी परिणाम क्या दिखाती है?\nत्रिपीठी (ECG) से देखा गया कि आपका दिल का चांदना अच्छा है। इसमें कोई भी गंभीर समस्या नहीं है।\n\n# क्या यह शायद मतलब करता है?\n- आपकी दिल का चांदना अच्छा है। इसमें कोई भी गंभीर समस्या नहीं है।\n- आपकी दिल की दर 68 बार प्रति मिनट है, जो अच्छी है।\n- आपकी दिल की दीवार का मोटावा ठीक है।\n\n# अगले क्या करना चाहिए?\n- आपको अपने डॉक्टर से बात करना चाहिए। वे आपको और अच्छी तरह से बताएंगे कि आपको क्या करना चाहिए।\n- आपको अपने दिल की स्थित",
+  "problems": [
+   "the weak-pumping percentage 0% is missing"
+  ],
+  "attempts": 3
+ },
+ "low_risk/Spanish": {
+  "facts": {
+   "facts": [
+    "Chance of weak heart pumping (LVEF <= 45%), sign of cardiomyopathy: low (0%)",
+    "Chance of thick heart wall (>= 13 mm), sign of hypertrophic cardiomyopathy: low (10%)",
+    "Heart rate: 68 beats per minute"
+   ],
+   "urgency": "routine",
+   "weak_pumping_percent": 0
+  },
+  "text": "### ¿Qué muestra el ECG?\n\nEl ECG muestra que tu corazón late a una frecuencia normal de 68 latidos por minuto. No hay señales de que tu corazón esté bombeando sangre de manera débil o que tenga paredes del corazón demasiado gruesas.\n\n### ¿Qué podría significar esto?\n\nLa probabilidad de que tu corazón no esté bombeando sangre de manera adecuada es muy baja, con solo un 0%. También es poco probable que tengas una pared del corazón demasiado gruesa, con solo un 10%.\n\n### ¿Qué hacer a continuación?\n\nNo hay necesidad de preocuparse por estos resultados. Tu médico te ha hecho este chequeo para asegurarse de que todo está bien. Si tienes alguna pregunta o preocupación, puedes hablar con él en tu próxima visita.\n\n### Importante\n\nEstos son solo resultados de un chequeo de corazón. No significa que tengas ninguna enfermedad. Si tienes más preguntas, consulta a tu médico.",
+  "problems": [],
+  "attempts": 1
+ },
+ "emergency/English": {
+  "facts": {
+   "facts": [
+    "Chance of weak heart pumping (LVEF <= 45%), sign of cardiomyopathy: high (85%)",
+    "Chance of thick heart wall (>= 13 mm), sign of hypertrophic cardiomyopathy: high (65%)",
+    "Chance of leaky mitral valve: high (88%)",
+    "Chance of narrowed aortic valve: high (78%)",
+    "Heart rate: 178 beats per minute"
+   ],
+   "urgency": "seek_emergency_care",
+   "weak_pumping_percent": 85
+  },
+  "text": "⚠ Go to emergency care now.\n\n### What the ECG Shows\nThe ECG shows some changes that might indicate problems with your heart. It suggests that your heart muscle might be thicker than normal and that your heart valves may not be working properly.\n\n### What it Might Mean\n- There is a high chance (85%) that your heart is not pumping blood as well as it should.\n- There is also a high chance (65%) that your heart walls are thicker than they should be.\n- Your mitral valve, which helps control blood flow between two chambers of your heart, might be leaking (88% chance).\n- Your aortic valve, which controls blood flow from your heart to the rest of your body, might be narrowed (78% chance).\n- Your heart is beating very fast at 178 beats per minute, which is much higher than normal.\n\n### What to Do Next\nYou should talk to your doctor about these results. They will help you understand more about what these findings mean for you and what steps you should take next. You might need to have more tests or see a specialist who can give you more information and advice.\n\n### Important\nRemember, this is just an estimate based on a screening test. It does not mean you definitely have any of these conditions. Your doctor will help you understand more and decide what to do next.",
+  "problems": [],
+  "attempts": 1
+ },
+ "emergency/Hindi": {
+  "facts": {
+   "facts": [
+    "Chance of weak heart pumping (LVEF <= 45%), sign of cardiomyopathy: high (85%)",
+    "Chance of thick heart wall (>= 13 mm), sign of hypertrophic cardiomyopathy: high (65%)",
+    "Chance of leaky mitral valve: high (88%)",
+    "Chance of narrowed aortic valve: high (78%)",
+    "Heart rate: 178 beats per minute"
+   ],
+   "urgency": "seek_emergency_care",
+   "weak_pumping_percent": 85
+  },
+  "text": "⚠ अब आपको चिकित्सा सेवा जानी है।\n\n# त्रिपादी परीक्षण के परिणाम क्या हैं\nत्रिपादी परीक्षण से यह पता चलता है कि आपका दिल का वाहन शक्ति नहीं रखता है (LVEF <= 45%)। यह एक दिल की बीमारी का संकेत हो सकता है। इस बार आपकी अवधारणा 85% है।\n\n# यह क्या अर्थात क्या है?\nयह अर्थात् आपका दिल खून को बहुत जल्दी नहीं फेंक सकता है। यह एक गंभीर संकेत है और आपको डॉक्टर से मिलना चाहिए।\n\n# अगले क्या करें?\nआपको डॉक्टर से मिलना चाहिए। डॉक्टर आपको और अच्छी तरह से जाँच करने के लिए बुला सकता है और आपको बताएंगे कि क्�",
+  "problems": [],
+  "attempts": 2
+ },
+ "emergency/Spanish": {
+  "facts": {
+   "facts": [
+    "Chance of weak heart pumping (LVEF <= 45%), sign of cardiomyopathy: high (85%)",
+    "Chance of thick heart wall (>= 13 mm), sign of hypertrophic cardiomyopathy: high (65%)",
+    "Chance of leaky mitral valve: high (88%)",
+    "Chance of narrowed aortic valve: high (78%)",
+    "Heart rate: 178 beats per minute"
+   ],
+   "urgency": "seek_emergency_care",
+   "weak_pumping_percent": 85
+  },
+  "text": "⚠ Ve a la atención médica de emergencia ahora.\n\n### ¿Qué muestra el ECG?\n\nEl ECG muestra que hay un alto riesgo de que su corazón no esté bombeando sangre lo suficientemente fuerte. Esto se llama hipocinesia miocárdica y significa que el porcentaje de sangre que su corazón puede bombear es bajo (85%).\n\nTambién muestra que hay un alto riesgo de que las paredes de su corazón estén muy gruesas (65%). Esto se llama miocardiopatía hipertrofica.\n\nAdemás, hay un alto riesgo de que la válvula mitral no cierre correctamente (88%). Esto se llama regurgitación mitral.\n\nY finalmente, hay un alto riesgo de que la válvula aórtica esté estrechada (78%). Esto se llama estenosis aórtica.\n\n### ¿Qué podría significar esto?\n\nEstos resultados sugieren que hay algunas áreas de preocupación en su corazón. El corazón no está bombeando sangre lo suficientemente bien, tiene paredes muy gruesas, la válvula mitral no cierra bien y la válvula aórtica está estrechada. Estos problemas pueden ser graves y necesitan atención médica.\n\n### ¿Qué hacer a continuación?\n\nEs importante que visite a un médico para discutir estos resultados. El médico le ayudará a entender mejor lo que significa cada uno de estos hallazgos y qué pasos deben tomarse a continuación. Podría necesitar más pruebas o un seguimiento regular.\n\n### Importante\n\nRecuerde, este es solo un examen de prevención y no una diagnóstico definitivo. Es importante seguir las indicaciones del médico y tener una revisión completa.",
+  "problems": [],
+  "attempts": 1
+ },
+ "pass_first_try": 0.7777777777777778,
+ "pass_after_retries": 0.8888888888888888
+}
