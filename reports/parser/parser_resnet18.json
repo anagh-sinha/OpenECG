@@ -1,0 +1,63 @@
+{
+ "backbone": "resnet18",
+ "trainable": 806838,
+ "total": 3589622,
+ "log": [
+  {
+   "orientation_acc": 0.8775,
+   "layout_acc": 0.9525,
+   "trace_iou": 0.22451935143643578,
+   "lead_pixel_acc": 0.399329295661401,
+   "epoch": 0
+  },
+  {
+   "orientation_acc": 0.955,
+   "layout_acc": 0.98,
+   "trace_iou": 0.43661744569708594,
+   "lead_pixel_acc": 0.4496870451597684,
+   "epoch": 1
+  },
+  {
+   "orientation_acc": 0.9325,
+   "layout_acc": 0.9775,
+   "trace_iou": 0.4366288638494221,
+   "lead_pixel_acc": 0.4794716661406858,
+   "epoch": 2
+  },
+  {
+   "orientation_acc": 0.9625,
+   "layout_acc": 0.985,
+   "trace_iou": 0.4651644731754844,
+   "lead_pixel_acc": 0.5213810080553851,
+   "epoch": 3
+  },
+  {
+   "orientation_acc": 0.9675,
+   "layout_acc": 0.9925,
+   "trace_iou": 0.45056322190971854,
+   "lead_pixel_acc": 0.5395302728602447,
+   "epoch": 4
+  },
+  {
+   "orientation_acc": 0.9725,
+   "layout_acc": 0.995,
+   "trace_iou": 0.4639485927550566,
+   "lead_pixel_acc": 0.5458866123398254,
+   "epoch": 5
+  },
+  {
+   "orientation_acc": 0.9775,
+   "layout_acc": 0.9975,
+   "trace_iou": 0.45960843417567787,
+   "lead_pixel_acc": 0.5550278739824972,
+   "epoch": 6
+  },
+  {
+   "orientation_acc": 0.98,
+   "layout_acc": 0.9925,
+   "trace_iou": 0.4614334853258899,
+   "lead_pixel_acc": 0.5555604577068647,
+   "epoch": 7
+  }
+ ]
+}
